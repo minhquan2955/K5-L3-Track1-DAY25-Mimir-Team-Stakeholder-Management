@@ -1,31 +1,29 @@
-# Bài 2 · Pitch kết luận trước và RACI
+# Bài 2 · Pitch và RACI
 
-## Stakeholder chính
+**Stakeholder chính** Trưởng nhóm sinh viên dự kiến tham gia pilot. Mối lo là hạn AI điền sai có thể khiến người làm phần phụ thuộc chờ nhầm, còn việc đọc cả nhóm chat có thể làm thành viên mất quyền kiểm soát tin nhắn của họ.
 
-- Người / vai trò: [điền]
-- Mối lo chính: [điền]
+## Pitch của nhóm
 
-## Pitch của nhóm · tối đa nửa trang
+Đề nghị anh/chị cho nhóm thử một tuần bản cải tiến Option C trên dữ liệu giả. Bản thử đặt nguồn biên bản và tin nhắn liên quan cạnh hạn AI điền, đánh dấu khi hai nguồn khác nhau và để nhóm phó xác nhận trước khi chia sẻ bảng.
 
-- **Kết luận / đề xuất:** [điền]
-- **Lý do:** [điền]
-- **Bằng chứng:** [điền nguồn hoặc cách đo]
-- **Việc cần quyết định:** [điền]
+Day 19 có hai trong ba lượt chọn C vì muốn giảm thao tác. Hai phiếu T2 và T3 chưa ghi nhận việc phát hiện hạn Slide sai khi thử C. Cả ba lượt đều thử theo thứ tự A → B → C, và lời giải thích của điều phối có thể ảnh hưởng đến lựa chọn. Vòng này sẽ đổi thứ tự giữa bản gốc và bản cải tiến, ghi hạn cuối cùng và thao tác mở nguồn trước khi gợi ý. [Tổng hợp thử nghiệm Day 19](https://github.com/minhquan2955/K5-Track1-Day19-Mimir/blob/main/interview/group-feedback-synthesis.md)
 
-**Phản biện có khả năng gặp:** [điền]
+Xin anh/chị xác nhận một nhóm phó tham gia thử và một buổi xem lại kết quả cuối tuần. Nếu sau đó xem xét dùng chính thức, nhóm sẽ trình kết quả thử, xin đồng ý riêng cho nguồn dữ liệu thật và thống nhất quyền tạm dừng trước khi xin quyết định.
 
-**Câu trả lời:** [điền]
+**Phản biện** Nếu nguồn cạnh hạn cũng sai hoặc đòi quyền đọc cả chat, nhóm vẫn có thể chốt nhầm và lộ tin riêng.
 
-## RACI · 5–6 dòng
+**Trả lời** Bản thử dùng dữ liệu giả có sẵn ca mâu thuẫn giữa biên bản và chat. Khi có mâu thuẫn, nhóm phó xem cả hai nguồn và giữ trạng thái “hạn chưa rõ” nếu chưa xác minh được. Nếu có vòng dùng thật, chỉ nhập đoạn được đồng ý và dừng xử lý khi phát hiện truy cập ngoài phạm vi hoặc bảng chia sẻ có sai lệch.
 
-R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thông báo. Mỗi dòng đúng một A, ít nhất một R; AI không là A. Với việc của dự án, R và A thuộc team; stakeholder chỉ là A ở quyết định thuộc quyền của họ và cần được xác nhận.
+## RACI đề xuất
 
-| Công việc / quyết định | R | A | C | I |
+R thực hiện, A chịu trách nhiệm cuối, C được hỏi trước và I được báo sau. Các vai trò của Mimir là phân công dự kiến.
+
+| Việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| Tạm dừng hệ thống | [điền] | [điền] | [điền] | [điền] |
-| Xin quyết định dùng chính thức | [điền] | [điền] | [điền] | [điền] |
+| Chốt dữ liệu giả, phạm vi và kịch bản pilot | Bình | Quân | Ba, trưởng nhóm pilot | Nhóm phó pilot |
+| Dựng Option C có trích dẫn cạnh hạn và cờ xung đột | Ba | Quân | Bình, nhóm phó pilot | Trưởng nhóm pilot |
+| Điều phối test, ghi hạn chốt và thao tác đối chiếu | Bình | Quân | Ba, nhóm phó pilot | Trưởng nhóm pilot |
+| Tạm dừng hệ thống, ngắt xử lý tự động và chuyển sang cập nhật tay | Ba | Quân | Bình | Trưởng nhóm và nhóm phó pilot |
+| Xin quyết định dùng chính thức, kèm kết quả test và điều kiện sử dụng dữ liệu | Quân | Trưởng nhóm pilot (đề xuất, cần xác nhận quyền quyết định trong nhóm) | Bình, Ba, nhóm phó và thành viên cung cấp dữ liệu | Thành viên nhóm pilot |
 
-Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
+[Phiếu pitch cá nhân](../working/02-pitch-ca-nhan.md)
