@@ -1,6 +1,9 @@
 # Bài 3 · Thiết kế AI team Mimir
 
-**Giai đoạn** Kiểm chứng Option C sau thử nghiệm prototype Day 19. **Kiến trúc tập trung** trong nhóm ba người để quyết định về luồng duyệt, chất lượng trích xuất và giới hạn nguồn đi cùng nhau. Nhóm cần chia sẻ kịch bản và quy trình tạm dừng để giảm phụ thuộc vào người dựng prototype.
+**Giai đoạn** Kiểm chứng Option C sau thử nghiệm prototype Day 19. **Kiến trúc tập trung** trong một nhóm 3 người:
+- **Nhu cầu phối hợp:** thiết kế luồng duyệt bảng, kiểm thử phát hiện sai hạn và kiểm soát phạm vi nguồn dữ liệu gắn chặt với nhau, cần phản hồi qua lại hằng ngày.
+- **Lợi ích của mô hình:** thống nhất tiêu chí đánh giá và chuẩn dữ liệu trên một đầu mối duy nhất, giảm độ trễ bàn giao khi team nhỏ và chưa mở rộng nhiều nhóm người dùng.
+- **Hạn chế và cách quản lý:** dễ phụ thuộc vào một người dựng prototype (Ba) và dễ nghẽn khi vừa sửa giao diện vừa lo kiểm soát truy cập; nhóm quản lý bằng cách chia sẻ kịch bản thử, ghi rõ quy trình tạm dừng/cập nhật tay (Quân là A, Ba là R) và nhờ cố vấn bảo vệ dữ liệu rà trước khi dùng dữ liệu thật.
 
 **Team Topologies** Stream-aligned team. Mimir sở hữu luồng từ nhập biên bản và đoạn chat đã chọn đến bảng việc có nguồn để nhóm phó đối chiếu, xử lý mục mơ hồ và chốt trước khi chia sẻ.
 

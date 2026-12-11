@@ -17,6 +17,7 @@
 | Công cụ | Dùng vào việc gì                    | Nội dung kiểm tra                                                                                                                                    |
 | ------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Codex   | Soạn và rà soát nội dung bài Day 25 | Tôi dùng Codex để rà ma trận stakeholder, kiểm tra mỗi dòng RACI có đúng một người chịu trách nhiệm cuối và kiểm tra các mốc trong kế hoạch 30 ngày. |
+| Antigravity (Gemini) | Rà soát Bài 3, Bài 4 và phần đóng góp của Ba | Ba dùng để rà tiêu chí CP3/CP4 theo RUBRIC.md, đối chiếu số liệu Day 19 khi chấm Team Health và tự kiểm tra lại toàn bộ nội dung trước khi commit. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -29,6 +30,9 @@ Nhóm đã chốt các phân công dưới đây. Mỗi thành viên bổ sung k
 ### NguyenVanBa-2A202603489
 
 - **Phần việc** Thiết kế sơ đồ AI team và rà trách nhiệm khi cần tạm dừng hệ thống. [Bài 3](report/team/03-ai-team.md) · [Bài 2](report/team/02-pitch-raci.md)
+- **Kết quả thực tế** Hoàn thiện [Bài 3](report/team/03-ai-team.md) (kiến trúc tập trung, Stream-aligned team, sơ đồ Mermaid, bảng vai trò hiện tại/6 tháng và thứ tự bổ sung 3 vị trí); tự chấm 4 khía cạnh Team Health (2, 3, 4, 3) kèm căn cứ trong [phiếu điểm](report/working/04-diem-ca-nhan.md) và tổng hợp điểm nhóm cùng chênh lệch lớn nhất (Chất lượng AI: 2–4) sang [Bài 4](report/team/04-team-health-growth.md).
+- **Đóng góp vào thảo luận** Tiếp thu góp ý của Bình để bổ sung rõ nhu cầu phối hợp, lợi ích và hạn chế phụ thuộc một người dựng prototype cùng cách quản lý ở [Bài 3](report/team/03-ai-team.md); rà dòng RACI tạm dừng hệ thống (`R=Ba, A=Quân`) và phương án xử lý mâu thuẫn nguồn ở [Bài 2](report/team/02-pitch-raci.md); hoàn thiện pitch cá nhân 3 câu gửi thành viên cung cấp tin nhắn trong [nháp pitch](report/working/02-pitch-ca-nhan.md).
+- **Điều rút ra** Khi đối chiếu điểm Team Health, góc nhìn kỹ thuật cho thấy điểm yếu nhất hiện tại là chất lượng AI (phản hồi dựng sẵn, chưa có cờ xung đột) và rủi ro phụ thuộc một người dựng prototype. Vì vậy ưu tiên số 1 không phải nối model ngay mà là rà quyền dữ liệu/cơ chế tạm dừng và đặt nguồn gốc cạnh hạn để người dùng tự kiểm chứng.
 
 ### DoThiThanhBinh-2A202603709
 

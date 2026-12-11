@@ -2,14 +2,14 @@
 
 ## Hiện trạng
 
-| Khía cạnh | Trung bình | Thấp–cao | Dữ liệu từ Day 19 để nhóm đối chiếu khi chấm |
-| --- | --- | --- | --- |
-| Chất lượng AI | Chờ điểm | Chờ điểm | Option C điền sai hạn Slide trong tình huống dựng sẵn. Chưa có đánh giá model thật. |
-| Tiến độ | Chờ điểm | Chờ điểm | Có ba prototype, ba phiếu thử và một thay đổi đã chốt cho vòng tiếp theo. |
-| Tinh thần team | Chờ điểm | Chờ điểm | Có phần tự nhìn lại của ba thành viên. Cần từng người tự đánh giá trải nghiệm phối hợp. |
-| Tốc độ ra sản phẩm | Chờ điểm | Chờ điểm | Có ba bản HTML để thử. Chưa có số đo thời gian từ chốt thay đổi đến bản kiểm thử. |
+| Khía cạnh | Trung bình | Thấp–cao | Dữ liệu từ Day 19 và quan sát khi chấm |
+| --- | ---: | --- | --- |
+| Chất lượng AI | 2,7 | 2–4 | Option C điền sai hạn Slide trong tình huống dựng sẵn, phiếu T2 và T3 chưa ghi nhận tester tự phát hiện; chưa đánh giá trên model thật. |
+| Tiến độ | 3,3 | 3–4 | Đã có 3 prototype HTML, 3 phiếu thử và chốt 1 thay đổi cho vòng sau, nhưng bản cải tiến có trích dẫn cạnh hạn và quy trình tạm dừng chưa xong để thử. |
+| Tinh thần team | 4,7 | 4–5 | Cả 3 thành viên chia sẻ thẳng thắn điểm chưa đạt ở Day 19 và góp ý trực tiếp cho nhau; còn rủi ro dồn việc dựng prototype vào một người. |
+| Tốc độ ra sản phẩm | 3,3 | 3–4 | Dựng nhanh được 3 bản HTML để thử trong Day 19, nhưng chưa có số đo thời gian từ lúc chốt thay đổi đến khi có bản kiểm thử mới. |
 
-**Chênh lệch lớn nhất** Chờ ba thành viên điền [phiếu 1–5](../working/04-diem-ca-nhan.md). Tính cao nhất trừ thấp nhất cho mỗi khía cạnh, đối chiếu các khía cạnh đồng hạng nếu có và ghi điều nhóm rút ra. Các ưu tiên tạm thời bên dưới dựa trên [kết quả Day 19](https://github.com/minhquan2955/K5-Track1-Day19-Mimir/blob/main/interview/group-feedback-synthesis.md).
+**Chênh lệch lớn nhất** **Chất lượng AI** lệch 2 điểm (2–4: Quân chấm 4, Ba và Bình chấm 2) theo [phiếu 1–5](../working/04-diem-ca-nhan.md). Nguyên nhân là Quân nhìn từ trải nghiệm giảm thao tác ở T1 (chọn Option C vì bảng điền sẵn và vẫn sửa được), trong khi Ba và Bình đánh giá theo độ tin cậy kỹ thuật và kiểm thử (phản hồi vẫn dựng sẵn, chưa có model thật và lỗi sai hạn Slide chưa được tester phát hiện). **Điều nhóm rút ra:** không đánh giá chất lượng dựa trên cảm giác tiện tay, mà phải gắn nguồn đối chiếu cạnh hạn và đo trực tiếp tỷ lệ tester tự phát hiện lỗi trong vòng thử tới, dựa trên [kết quả Day 19](https://github.com/minhquan2955/K5-Track1-Day19-Mimir/blob/main/interview/group-feedback-synthesis.md).
 
 ## Kế hoạch 30 ngày
 
