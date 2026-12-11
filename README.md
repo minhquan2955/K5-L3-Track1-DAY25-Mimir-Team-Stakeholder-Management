@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Mimir |
+| Dự án và việc AI hỗ trợ | Case 6 · Meeting notes. AI đối chiếu biên bản và tin nhắn sau họp để cập nhật người nhận, hạn giao và trạng thái đầu việc. |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp là nhóm phó phụ trách bảng việc. Trưởng nhóm tham gia pilot dự kiến quyết định việc dùng trong nhóm, cần xác nhận trước khi thử. |
+| Giai đoạn hiện tại | Đã thử ba micro-prototype trên dữ liệu giả với phản hồi dựng sẵn. [Hồ sơ Day 19](https://github.com/minhquan2955/K5-Track1-Day19-Mimir) |
+| Vấn đề cần xử lý tiếp | Đặt tin nhắn gốc cạnh hạn AI điền trong Option C, rồi đo xem người dùng có tự phát hiện và sửa hạn Slide trước khi chốt bảng. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
