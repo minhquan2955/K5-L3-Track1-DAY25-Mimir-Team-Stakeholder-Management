@@ -2,6 +2,8 @@
 
 Các vai trò bên ngoài Mimir, mức ảnh hưởng, mức quan tâm và thái độ dưới đây là giả định cho một nhóm sinh viên tham gia pilot. Cần xác nhận quyền quyết định và thái độ trước khi thử.
 
+![Ma trận stakeholder của Meeting notes theo mức ảnh hưởng và mức quan tâm](01-stakeholder.png)
+
 | Ảnh hưởng | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
 | Cao | Giữ hài lòng · Giảng viên/TA phụ trách lớp (có thể cho phép triển khai ở cấp lớp) | Quản lý chặt · Trưởng nhóm pilot (quyết định dùng trong nhóm), thành viên cung cấp tin nhắn (có quyền từ chối cung cấp), Nguyễn Văn Ba (phụ trách prototype) |

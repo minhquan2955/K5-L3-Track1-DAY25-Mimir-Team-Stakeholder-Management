@@ -26,6 +26,9 @@ Nhóm đã chốt các phân công dưới đây. Mỗi thành viên bổ sung k
 ### NguyenMinhQuan-2A202603510
 
 - **Phần việc** Lập ma trận stakeholder, soạn pitch và phân vai RACI. [Bài 1](report/team/01-stakeholder.md) · [Bài 2](report/team/02-pitch-raci.md)
+- **Kết quả thực tế** Tôi lập ma trận cho bảy stakeholder, ghi mối lo và cách làm việc với từng bên. Tôi soạn pitch đề xuất thử Option C trên dữ liệu giả và lập bảng RACI năm dòng, trong đó có quy trình tạm dừng hệ thống và bước xin quyết định dùng chính thức. [Bài 1](report/team/01-stakeholder.md) · [Bài 2](report/team/02-pitch-raci.md)
+- **Rà soát bài nhóm** Tôi kiểm tra mỗi dòng RACI có đúng một người chịu trách nhiệm cuối và ít nhất một người thực hiện. Tôi cũng tự chấm bốn khía cạnh Team Health và ghi căn cứ cho từng điểm. [Bảng RACI](report/team/02-pitch-raci.md#raci-đề-xuất) · [Phiếu điểm](report/working/04-diem-ca-nhan.md)
+- **Điều rút ra** Khi phân vai, tôi thấy cần làm rõ ai có quyền tạm dừng hệ thống trong lúc thử và ai quyết định dùng chính thức. Khi rà pitch, tôi thấy người dùng thích bảng được điền sẵn, nhưng nhóm vẫn cần quan sát xem họ có tự phát hiện và sửa hạn sai trước khi chốt hay không.
 
 ### NguyenVanBa-2A202603489
 
