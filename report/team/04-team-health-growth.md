@@ -16,7 +16,7 @@
 | Ưu tiên | Việc và thời hạn | Phụ trách dự kiến | Dấu hiệu hoàn thành |
 | --- | --- | --- | --- |
 | Phát hiện hạn AI điền sai | Ngày 1–7, bổ sung trích dẫn cạnh hạn, hiển thị hai nguồn khi xung đột và kiểm tra luồng sửa trước khi chốt | Ba | Bản demo có ca Slide và ca Use Case chưa rõ hạn, mỗi ca có kết quả mong đợi |
-| Kiểm thử ít thiên lệch hơn | Ngày 8–20, dùng cùng nhiệm vụ, đổi thứ tự hai bản giữa các lượt và giữ lời dẫn trung tính | Bình | Có phiếu từng lượt ghi thứ tự, hạn chốt và thao tác mở nguồn trước khi gợi ý |
+| Kiểm thử ít thiên lệch hơn | Ngày 8–20: thử 4–6 lượt với người chưa từng thấy prototype, cùng nhiệm vụ (người nhận và hạn Use Case, hạn Slide). Đổi thứ tự bản gốc và bản cải tiến giữa hai nửa số lượt, dùng một lời dẫn viết sẵn và quay màn hình mỗi lượt | Bình | Mỗi lượt có phiếu ghi thứ tự bản, nguyên văn lời dẫn, hạn Slide tester chốt cuối (đối chiếu đáp án thứ 7) và việc đã mở tin nhắn gốc trước khi điều phối gợi ý chưa. Có ít nhất 4 phiếu đủ ô |
 | Kiểm soát phạm vi đọc và dừng thử | Ngày 21–30, rà nguồn được phép, diễn tập tạm dừng và cập nhật tay trên dữ liệu giả | Quân | Có checklist đồng ý, danh sách nguồn và biên bản diễn tập ghi người ra quyết định |
 
 **Năng lực cần nâng** Governance cho vai trò kỹ thuật (Ba), tự đánh giá dự kiến L1 → hướng tới L2. Trong 30 ngày, lập bảng quyền theo nguồn, mô phỏng một lần đọc ngoài phạm vi và nhờ Quân, Bình rà quy trình ngắt xử lý.
